@@ -1,6 +1,6 @@
 # Blazor Kanban - Swimlane Row Custom Sorting 
 
-This sample demonstrates how to implement custom sorting for swimlane rows in the Syncfusion Blazor Kanban component. It shows how to control the swimlane order programmatically to match business requirements or user preferences.
+This sample demonstrates how to implement custom sorting for swimlane rows in the Syncfusion [Blazor Kanban](https://www.syncfusion.com/gantt-sdk/blazor-kanban-board) component. It shows how to control the swimlane order programmatically to match business requirements or user preferences.
 
 ## Overview
 
@@ -12,27 +12,42 @@ Use this sample to learn how to apply a custom ordering mechanism for swimlane r
 - Integration with the Syncfusion Kanban component
 - Example code showing how to compute and apply a custom row order
 
-**Documentation**: https://blazor.syncfusion.com/documentation/kanban/swimlane#custom-order
-
 ## Prerequisites
 
-- Visual Studio 2022 (or later)
-- The .NET SDK required by the solution
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Run the project
+## How to run the project
 
-1. Clone the repository to a local folder.
-2. Open the solution in Visual Studio 2022.
-3. Restore NuGet packages by rebuilding the solution or running `dotnet restore`.
-4. Build and run the project from Visual Studio.
+**Visual Studio 2026**:
 
-Optional CLI commands:
+* Checkout this project to a location in your disk.
+* Open the project (`SwimlaneSorting.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-```powershell
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `SwimlaneSorting.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
 dotnet restore
-dotnet build
 ```
 
-## Troubleshooting & support
+* Run the application:
 
-If you encounter issues, confirm that packages are restored, the project builds, and the license key is registered correctly. For more details about Syncfusion components consult the Syncfusion Blazor documentation.
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Documentation**: https://blazor.syncfusion.com/documentation/kanban/swimlane#custom-order
+
+**Online example**: https://blazor.syncfusion.com/demos/kanban/swimlane?theme=fluent2
